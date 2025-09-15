@@ -1,6 +1,10 @@
 import * as T from "../T"
+import { useContext } from "react"
+import { LanguageContext } from "../Contexts/LanguageContext"
 
-export default function( { lang } ) {
+export default function() {
+
+	const [ lang ] = useContext( LanguageContext )
 
 	return <footer>{ T[ lang ].rights }</footer>
 }
